@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MS Academy</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">LMS <span>Academy</span></div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#announcements">News</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header id="home">
+        <h1>Welcome to LMS Academy</h1>
+        <p>Learn. Master. Succeed. Your journey to excellence starts here with world-class education and innovative learning approaches.</p>
+    </header>
+
+    <!-- Hero Banner with Enrollment -->
+    <section class="hero-banner">
+        <h2>Enroll Today & Transform Your Future</h2>
+        <p>Join thousands of successful students who have achieved their dreams through our comprehensive programs. Limited seats available for the new semester!</p>
+        <button class="enroll-btn" id="enrollBtn">Enroll Now</button>
+    </section>
+
+    <!-- Enrollment Modal -->
+    <div class="modal" id="enrollmentModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal">&times;</button>
+            <h3>Student Enrollment Form</h3>
+            <form id="enrollmentForm">
+                <div class="form-group">
+                    <label for="studentName">Full Name:</label>
+                    <input type="text" id="studentName" name="studentName" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="program">Select Program:</label>
+                    <select id="program" name="program" required>
+                        <option value="">Choose a program</option>
+                        <option value="web-development">Web Development Bootcamp</option>
+                        <option value="data-science">Data Science & Analytics</option>
+                        <option value="digital-marketing">Digital Marketing Mastery</option>
+                        <option value="graphic-design">Graphic Design Professional</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="experience">Previous Experience:</label>
+                    <select id="experience" name="experience" required>
+                        <option value="">Select your level</option>
+                        <option value="beginner">Beginner - No prior experience</option>
+                        <option value="intermediate">Intermediate - Some knowledge</option>
+                        <option value="advanced">Advanced - Experienced learner</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="comments">Why do you want to join LMS Academy?</label>
+                    <textarea id="comments" name="comments" rows="4" placeholder="Tell us about your goals..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Submit Enrollment</button>
+            </form>
+        </div>
+    </div>
+
+    <main>
+        <!-- Programs Section -->
+        <section id="programs">
+            <h2>Our Programs</h2>
+            <div class="programs-grid">
+                <article class="program-card">
+                    <h3>Web Development Bootcamp</h3>
+                    <p>Master modern web technologies from HTML to advanced JavaScript frameworks.</p>
+                    <ul>
+                        <li>12-week intensive program</li>
+                        <li>HTML, CSS, JavaScript & React</li>
+                        <li>Real-world projects</li>
+                        <li>Job placement assistance</li>
+                    </ul>
+                    <button class="learn-more-btn" data-program="Web Development">Learn More</button>
+                </article>
+
+                <article class="program-card">
+                    <h3>Data Science & Analytics</h3>
+                    <p>Dive into the world of data analysis, machine learning, and AI.</p>
+                    <ul>
+                        <li>16-week comprehensive course</li>
+                        <li>Python, SQL & Statistics</li>
+                        <li>Machine Learning fundamentals</li>
+                        <li>Industry certifications</li>
+                    </ul>
+                    <button class="learn-more-btn" data-program="Data Science">Learn More</button>
+                </article>
+
+                <article class="program-card">
+                    <h3>Digital Marketing Mastery</h3>
+                    <p>Learn to create impactful digital marketing campaigns that drive results.</p>
+                    <ul>
+                        <li>10-week practical training</li>
+                        <li>SEO, SEM & Social Media</li>
+                        <li>Content marketing strategies</li>
+                        <li>Google Ads certification</li>
+                    </ul>
+                    <button class="learn-more-btn" data-program="Digital Marketing">Learn More</button>
+                </article>
+
+                <article class="program-card">
+                    <h3>Graphic Design Professional</h3>
+                    <p>Transform your creativity into professional design skills.</p>
+                    <ul>
+                        <li>14-week creative program</li>
+                        <li>Adobe Creative Suite mastery</li>
+                        <li>UI/UX design principles</li>
+                        <li>Portfolio development</li>
+                    </ul>
+                    <button class="learn-more-btn" data-program="Graphic Design">Learn More</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features">
+            <h2>Why Choose LMS Academy?</h2>
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon">🎓</div>
+                    <h3>Expert Instructors</h3>
+                    <p>Learn from industry professionals with years of real-world experience</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">💻</div>
+                    <h3>Hands-On Learning</h3>
+                    <p>Build real projects and gain practical skills that employers value</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">🌐</div>
+                    <h3>Flexible Schedule</h3>
+                    <p>Study at your own pace with 24/7 access to course materials</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Career Support</h3>
+                    <p>Get job placement assistance and career counseling after graduation</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Announcements Section -->
+        <section id="announcements">
+            <h2>Latest News & Announcements</h2>
+            <div class="announcements-list" id="announcementsList">
+                <article class="announcement-item">
+                    <h4>New Semester Registration Open!</h4>
+                    <p>Registration for our Spring 2025 semester is now open. Enroll early to secure your spot!</p>
+                    <span class="announcement-date">Posted: October 25, 2025</span>
+                </article>
+                <article class="announcement-item">
+                    <h4>Career Fair This Weekend</h4>
+                    <p>Join us for our annual career fair featuring top tech companies looking to hire LMS graduates.</p>
+                    <span class="announcement-date">Posted: October 22, 2025</span>
+                </article>
+                <article class="announcement-item">
+                    <h4>New AI & Machine Learning Course Launched</h4>
+                    <p>Introducing our cutting-edge AI course designed for the future of technology.</p>
+                    <span class="announcement-date">Posted: October 18, 2025</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- Interactive Demo Section -->
+        <section>
+            <h2>Interactive Learning Experience</h2>
+            <p style="text-align: center; margin-bottom: 1rem;">Experience how our platform brings learning to life with interactive features</p>
+            
+            <div class="demo-container">
+                <!-- Demo 1: Class Management -->
+                <article class="demo-box">
+                    <h3>Virtual Classroom - Student Management</h3>
+                    <p>Add students to your virtual classroom roster (Click to remove)</p>
+                    <input type="text" id="studentInput" class="student-input" placeholder="Enter student name...">
+                    <button class="demo-btn" id="addStudentBtn">Add Student</button>
+                    <ul class="student-list" id="studentList">
+                        <li>Alice Johnson</li>
+                        <li>Bob Smith</li>
+                    </ul>
+                </article>
+
+                <!-- Demo 2: Course Information Display -->
+                <article class="demo-box">
+                    <h3>Course Information Display</h3>
+                    <p id="courseInfo">Welcome to LMS Academy's Interactive Learning Platform</p>
+                    <button class="demo-btn" id="changeCourseBtn">Show Today's Course</button>
+                    <button class="demo-btn" id="resetCourseBtn">Reset</button>
+                </article>
+
+                <!-- Demo 3: Dark Mode Toggle -->
+                <article class="demo-box">
+                    <h3>Learning Environment Preferences</h3>
+                    <div id="modeBox" class="light-mode" style="padding: 2rem; border-radius: 8px; text-align: center;">
+                        <p>Toggle between light and dark reading modes for comfortable learning</p>
+                        <button class="demo-btn" id="modeToggleBtn" style="margin-top: 1rem;">Toggle Reading Mode</button>
+                    </div>
+                </article>
+
+                <!-- Demo 4: Interactive Notifications -->
+                <article class="demo-box">
+                    <h3>Campus Notification System</h3>
+                    <button class="demo-btn" id="notifyBtn">Show Notification</button>
+                    <button class="demo-btn" id="clearNotifyBtn">Clear Notifications</button>
+                    <div class="demo-output" id="notificationOutput">Click to see campus notifications...</div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About LMS Academy</h3>
+                <p>LMS Academy is a premier learning institution dedicated to providing quality education and empowering students to achieve their career goals through innovative teaching methods.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#programs">Our Programs</a></li>
+                    <li><a href="#features">Why Choose Us</a></li>
+                    <li><a href="#announcements">News & Events</a></li>
+                    <li><a href="#">Student Portal</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li>📍 123 Education Street, Accra, Ghana</li>
+                    <li>📞 +233 20 123 4567</li>
+                    <li>✉️ <a href="mailto:info@lmsacademy.edu">info@lmsacademy.edu</a></li>
+                    <li>🌐 <a href="#">www.lmsacademy.edu</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Office Hours</h3>
+                <ul>
+                    <li>Monday - Friday: 8:00 AM - 6:00 PM</li>
+                    <li>Saturday: 9:00 AM - 3:00 PM</li>
+                    <li>Sunday: Closed</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 LMS Academy. All Rights Reserved. | Built with JavaScript DOM Manipulation</p>
+        </div>
+    </footer>
+
+</body>
+</html>
